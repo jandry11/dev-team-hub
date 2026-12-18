@@ -3,3 +3,4 @@
 ## Rol: Desarrollador / Especialista en Testing 
 ## Habilidades Principales: Git, Python, HTML/CSS 
 ## Contribucion al Proyecto: Modulo de perfil y herramientas 
+## GitHub: @jandry11 
